@@ -192,7 +192,7 @@ export default function GalleryPage() {
       <div className={gp.headerSection}>
         
         <span className={gp.badge}>
-          SRS Section 7 · 12-Year Media Vault
+          SRS Section 7 · 7-Year Media Vault
         </span>
 
         <motion.h1
@@ -345,7 +345,7 @@ export default function GalleryPage() {
       <div className={gp.galleryFooter}>
         <div className={gp.footerGrid}>
           <div className={gp.statItem}>
-            <span className={gp.statNum}>12+</span>
+            <span className={gp.statNum}>7+</span>
             <span className={gp.statText}>Years of Archive</span>
           </div>
           <div className={gp.statItem}>
@@ -362,7 +362,7 @@ export default function GalleryPage() {
           </div>
           <div>
             <button
-              onClick={() => alert('Downloading official 12-Year Media & Press Kit (PDF)...')}
+              onClick={() => alert('Downloading official 7-Year Media & Press Kit (PDF)...')}
               style={{
                 padding: '0.65rem 1.75rem',
                 borderRadius: '9999px',

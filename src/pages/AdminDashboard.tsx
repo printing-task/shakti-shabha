@@ -80,10 +80,25 @@ export default function AdminDashboard() {
   const { user, adminProfile, signOut, isAdmin, isLoading } = useAuth()
   const navigate = useNavigate()
   const [section, setSection] = useState<Section>('overview')
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   useEffect(() => {
     if (!isLoading && !user) navigate('/login')
   }, [isLoading, user, navigate])
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileMenuOpen(false)
+    }
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    window.addEventListener('keydown', handleKeyDown)
+    return () => {
+      document.body.style.overflow = prevOverflow
+      window.removeEventListener('keydown', handleKeyDown)
+    }
+  }, [mobileMenuOpen])
 
   if (isLoading) return (
     <ShaktiLoader
@@ -117,24 +132,49 @@ export default function AdminDashboard() {
     dispatch: 'The Shakti Dispatch — Weekly Insights & Newsletter CMS',
   }
 
+  const handleSelectSection = (key: Section) => {
+    setSection(key)
+    setMobileMenuOpen(false)
+  }
+
   const handleLogout = async () => {
+    setMobileMenuOpen(false)
     await signOut()
     navigate('/')
   }
 
   return (
     <div className={s.shell}>
+      {/* Mobile Drawer Backdrop */}
+      {mobileMenuOpen && (
+        <div
+          className={s.sidebarBackdrop}
+          onClick={() => setMobileMenuOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
       {/* ── Sidebar ── */}
-      <aside className={s.sidebar}>
-        <Link to="/" className={s.sidebarLogo}>
-          <div className={s.logoIcon}>
-            <GoogleIcon name="shield" size={24} style={{ color: '#bd1834' }} />
-          </div>
-          <div>
-            <span className={s.logoText}>Shakti Sabha</span>
-            <span className={s.logoSub}>Admin CMS</span>
-          </div>
-        </Link>
+      <aside className={`${s.sidebar} ${mobileMenuOpen ? s.sidebarOpen : ''}`}>
+        <div className={s.sidebarHeader}>
+          <Link to="/" className={s.sidebarLogo} onClick={() => setMobileMenuOpen(false)}>
+            <div className={s.logoIcon}>
+              <GoogleIcon name="shield" size={24} style={{ color: '#FFFFFF' }} />
+            </div>
+            <div>
+              <span className={s.logoText}>Shakti Sabha</span>
+              <span className={s.logoSub}>Admin CMS</span>
+            </div>
+          </Link>
+          <button
+            type="button"
+            className={s.mobileCloseBtn}
+            onClick={() => setMobileMenuOpen(false)}
+            aria-label="Close navigation menu"
+          >
+            <GoogleIcon name="close" size={20} />
+          </button>
+        </div>
 
         <div className={s.navSection}>
           <div className={s.navLabel}>Content</div>
@@ -142,7 +182,7 @@ export default function AdminDashboard() {
             <button
               key={item.key}
               className={`${s.navItem} ${section === item.key ? s.navItemActive : ''}`}
-              onClick={() => setSection(item.key)}
+              onClick={() => handleSelectSection(item.key)}
             >
               <span className={s.navIcon}>
                 <GoogleIcon name={item.icon} size={18} />
@@ -154,7 +194,13 @@ export default function AdminDashboard() {
 
         <div className={s.navSection}>
           <div className={s.navLabel}>Website</div>
-          <a className={s.navItem} href="/" target="_blank" rel="noopener noreferrer">
+          <a
+            className={s.navItem}
+            href="/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMobileMenuOpen(false)}
+          >
             <span className={s.navIcon}>
               <GoogleIcon name="language" size={18} />
             </span>
@@ -182,9 +228,35 @@ export default function AdminDashboard() {
       {/* ── Main ── */}
       <main className={s.main}>
         <div className={s.topBar}>
-          <span className={s.topBarTitle}>{sectionTitles[section]}</span>
+          <div className={s.topBarLeft}>
+            <button
+              type="button"
+              className={s.mobileMenuBtn}
+              onClick={() => setMobileMenuOpen(true)}
+              aria-label="Open navigation menu"
+              aria-expanded={mobileMenuOpen}
+            >
+              <GoogleIcon name="menu" size={22} />
+            </button>
+            <span className={s.topBarTitle}>{sectionTitles[section]}</span>
+          </div>
           <span className={s.topBarBadge}>{adminProfile?.role || 'Editor'}</span>
         </div>
+
+        {/* Mobile Quick-Switch Horizontal Nav */}
+        <nav className={s.mobileQuickNav} aria-label="Admin sections">
+          {navItems.map(item => (
+            <button
+              key={item.key}
+              type="button"
+              className={`${s.mobileQuickNavItem} ${section === item.key ? s.mobileQuickNavItemActive : ''}`}
+              onClick={() => handleSelectSection(item.key)}
+            >
+              <GoogleIcon name={item.icon} size={16} />
+              <span>{item.label}</span>
+            </button>
+          ))}
+        </nav>
 
         <div className={s.content}>
           {section === 'overview'    && <OverviewSection />}

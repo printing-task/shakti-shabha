@@ -510,7 +510,7 @@ export default function DomeGallery({
                   </p>
                 )}
                 <div style={{ marginTop: '0.75rem', fontSize: '0.72rem', color: '#C9A96E', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                  <GoogleIcon name="verified_user" size={16} /> Verified 12-Year On-Ground Archival Record
+                  <GoogleIcon name="verified_user" size={16} /> Verified 7-Year On-Ground Archival Record
                 </div>
               </div>
             </motion.div>

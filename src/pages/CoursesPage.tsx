@@ -153,12 +153,14 @@ const COURSES_DATA: CourseItem[] = [
   },
 ]
 
+/*
 const MERCH_DATA = [
   { icon: 'checkroom', title: 'Aaryaveera Flame Tee', price: '₹799', tag: '100% Organic Cotton' },
   { icon: 'menu_book', title: 'The Legal Collage Handbook', price: '₹450', tag: 'Paperback · 220 Pages' },
   { icon: 'sports_martial_arts', title: 'Traditional Bamboo Lathi Staff', price: '₹650', tag: 'Seasoned Wood · 5.5 ft' },
   { icon: 'shopping_bag', title: 'Shakti Sabha Warrior Tote', price: '₹399', tag: 'Durable Canvas' },
 ]
+*/
 
 export default function CoursesPage() {
   const [selectedCourse, setSelectedCourse] = useState<string | null>(null)
@@ -628,7 +630,7 @@ export default function CoursesPage() {
           </div>
         )}
 
-        {/* Technical Architecture Specs (SRS Section 11 Compliance) */}
+        {/* Technical Architecture Specs (SRS Section 11 Compliance) — Hidden for future release
         <div className={cp.techSpecsBox}>
           <div style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto 2.5rem' }}>
             <span style={{ fontSize: '0.72rem', letterSpacing: '0.15em', color: '#bd1834', fontWeight: 700, textTransform: 'uppercase' }}>
@@ -673,8 +675,9 @@ export default function CoursesPage() {
             </div>
           </div>
         </div>
+        */}
 
-        {/* E-Commerce Store Teaser */}
+        {/* E-Commerce Store Teaser — Hidden for future release
         <div className={cp.storeSection}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1rem' }}>
             <div>
@@ -706,6 +709,7 @@ export default function CoursesPage() {
             ))}
           </div>
         </div>
+        */}
 
         {/* ── COURSE INQUIRIES & ADMISSIONS CONTACT US SECTION ── */}
         <section className={cp.contactSection} id="admissions-contact">
