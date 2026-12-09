@@ -24,7 +24,7 @@
   --gold: #b28b50;
 
   --serif: 'Playfair Display', Georgia, serif;
-  --display: 'Cinzel', Georgia, serif;
+  --display: 'Playfair Display', Georgia, serif;
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
 
   /* --------------------------------------------------------------------------
@@ -62,7 +62,7 @@
   --font-serif: var(--serif);
   --font-cursive: var(--serif);
   --font-display: var(--serif);                     /* Editorial serif for titles & headings */
-  --font-brand: var(--display);                     /* Strictly for brand insignia (Cinzel) */
+  --font-brand: 'Cinzel', Georgia, serif;           /* Strictly for brand insignia (Cinzel) */
   --font-body: var(--sans);
   --font-devanagari: 'Noto Sans Devanagari', sans-serif;
 
@@ -141,7 +141,7 @@ h3, h4 {
 [class*="brandMark"],
 [class*="streamRoman"],
 [class*="roman"] {
-  font-family: var(--display, 'Cinzel', Georgia, serif) !important;
+  font-family: var(--font-brand, 'Cinzel', Georgia, serif) !important;
 }
 
 p, span, li, a, button, input, textarea, select {
