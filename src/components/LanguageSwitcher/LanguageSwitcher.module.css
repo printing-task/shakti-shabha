@@ -32,7 +32,7 @@
   color: var(--ink, #191817);
   cursor: pointer;
   transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-  font-family: var(--sans, 'DM Sans', sans-serif);
+  font-family: var(--sans, 'Inter', sans-serif);
   margin: 0;
 }
 
@@ -176,7 +176,7 @@
   border-radius: 9999px;
   padding: 0.55rem 1rem;
   cursor: pointer;
-  font-family: var(--btn-font, var(--sans, 'DM Sans', Arial, sans-serif));
+  font-family: var(--btn-font, var(--sans, 'Inter', Arial, sans-serif));
   font-size: 0.8rem;
   font-weight: 700;
   box-shadow: 0 8px 24px rgba(189, 24, 52, 0.4), 0 2px 6px rgba(0, 0, 0, 0.1);

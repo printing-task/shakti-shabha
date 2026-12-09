@@ -33,7 +33,7 @@
   overflow: hidden;
   background: #0c0c0d;
   color: #f4f1ea;
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
   touch-action: pan-y;
 }
 
@@ -315,7 +315,7 @@
 }
 
 .navPill {
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
   font-size: 0.56rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -441,7 +441,7 @@
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.5);
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
 }
 
 .scrollPill {
@@ -478,7 +478,7 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.55);
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
 }
 
 .footerPill {

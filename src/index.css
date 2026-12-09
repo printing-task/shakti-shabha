@@ -1,12 +1,12 @@
 /* ==========================================================================
    SHAKTI SABHA — CENTRAL DESIGN SYSTEM & THEME TOKENS
    Adapted to match the official theme & typography:
-   Playfair Display (Serif), Cinzel (Display), DM Sans (Body)
+   Playfair Display (Serif), Cinzel (Display), Inter (Body)
    Palette: Red (#bd1834), Ink (#191817), Muted (#716d68), Line (#e8e4df),
             Soft (#f7f5f2), Paper (#ffffff), Green (#246345), Blue (#48458f)
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
 
 :root {
   /* --------------------------------------------------------------------------
@@ -25,7 +25,7 @@
 
   --serif: 'Playfair Display', Georgia, serif;
   --display: 'Cinzel', Georgia, serif;
-  --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
 
   /* --------------------------------------------------------------------------
      2. PRIMARY BRAND COLORS (Navbar, Hero Accents, Buttons, Profile Highlights)
@@ -108,7 +108,7 @@
 
 /* ==========================================================================
    GLOBAL STANDARDIZED TYPOGRAPHY
-   Playfair Display for headings, Cinzel for display/emblems, DM Sans for body
+   Playfair Display for headings, Cinzel for display/emblems, Inter for body
    ========================================================================== */
 
 h1, h2, h3, h4, h5, h6 {
@@ -145,7 +145,7 @@ h3, h4 {
 }
 
 p, span, li, a, button, input, textarea, select {
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
 }
 
 p {
@@ -158,7 +158,7 @@ p {
 .theme-eyebrow,
 .eyebrow,
 [class*="eyebrow"] {
-  font-family: var(--font-primary, 'DM Sans', sans-serif);
+  font-family: var(--font-primary, 'Inter', sans-serif);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -323,7 +323,7 @@ p {
 }
 
 .section-paragraph {
-  font-family: var(--font-body, var(--sans, 'DM Sans', Arial, sans-serif));
+  font-family: var(--font-body, var(--sans, 'Inter', Arial, sans-serif));
   font-size: clamp(0.86rem, 1.1vw, 0.95rem);
   line-height: 1.68;
   color: var(--theme-text-muted, #555555);
@@ -346,7 +346,7 @@ body {
   cursor: default;
   background-color: #ecebe8;
   color: var(--ink, #191817);
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
   display: flex;
   flex-direction: column;
   overflow-x: hidden;
@@ -448,7 +448,7 @@ a[class*="btn"]:not([data-no-press]):active,
   align-items: center !important;
   justify-content: center !important;
   padding: 0.62rem 1.75rem !important;
-  font-family: var(--btn-font, var(--sans, 'DM Sans', Arial, sans-serif)) !important;
+  font-family: var(--btn-font, var(--sans, 'Inter', Arial, sans-serif)) !important;
   font-size: 0.76rem !important;
   font-weight: 600 !important;
   text-transform: uppercase !important;

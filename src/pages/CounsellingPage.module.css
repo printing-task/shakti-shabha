@@ -8,7 +8,7 @@
   position: relative;
   background-color: #FFFFFF;
   color: #1D1D1F;
-  font-family: var(--font-body, var(--sans, 'DM Sans', Arial, sans-serif));
+  font-family: var(--font-body, var(--sans, 'Inter', Arial, sans-serif));
   overflow-x: clip;
 }
 
@@ -229,7 +229,7 @@
 }
 
 .cardContent p {
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
   font-size: clamp(0.88rem, 1.05vw, 0.98rem);
   color: var(--muted, #716d68);
   line-height: 1.7;

@@ -25,8 +25,8 @@ export default function BrandIdentity() {
             <div className={s.typeMeta}>Display · Brand Identity · Emblems · Roman Numerals</div>
           </div>
           <div className={s.typeRow}>
-            <div className={s.typeSample} style={{ fontFamily: 'var(--sans, "DM Sans", Arial, sans-serif)', fontSize: '1.5rem', fontWeight: 500 }}>DM Sans</div>
-            <div className={s.typeMeta}>Body · UI · Navigation · Buttons · Clean &amp; Legible</div>
+            <div className={s.typeSample} style={{ fontFamily: 'var(--sans, "Inter", Arial, sans-serif)', fontSize: '1.5rem', fontWeight: 500 }}>Inter</div>
+            <div className={s.typeMeta}>Body · UI · Clean, neutral UI &amp; body sans-serif</div>
           </div>
           <div className={s.typeRow}>
             <div className={s.typeSample} style={{ fontFamily: 'Noto Sans Devanagari, sans-serif', fontSize: '1.5rem' }}>देवनागरी</div>

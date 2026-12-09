@@ -33,7 +33,7 @@
   color: rgba(255, 255, 255, 0.7);
   text-decoration: none;
   margin-bottom: 1.5rem;
-  font-family: var(--font-body, var(--sans, 'DM Sans', Arial, sans-serif));
+  font-family: var(--font-body, var(--sans, 'Inter', Arial, sans-serif));
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -303,7 +303,7 @@
   background: #FFFFFF;
   border: 1px solid #CBD5E1;
   border-radius: 10px;
-  font-family: var(--sans, 'DM Sans', Arial, sans-serif);
+  font-family: var(--sans, 'Inter', Arial, sans-serif);
   font-size: 0.88rem;
   color: #1E293B;
   line-height: 1.65;

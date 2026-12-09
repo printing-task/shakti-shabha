@@ -64,7 +64,7 @@ export default function ImpactGrid() {
               letterSpacing: '0.22em',
               color: '#bd1834',
               fontWeight: 700,
-              fontFamily: "var(--sans, 'DM Sans', Arial, sans-serif)",
+              fontFamily: "var(--sans, 'Inter', Arial, sans-serif)",
               marginBottom: '0.5rem',
               display: 'inline-flex',
               alignItems: 'flex-start',
@@ -87,7 +87,7 @@ export default function ImpactGrid() {
             style={{
               color: '#bd1834',
               textDecoration: 'none',
-              fontFamily: "var(--btn-font, var(--sans, 'DM Sans', Arial, sans-serif))",
+              fontFamily: "var(--btn-font, var(--sans, 'Inter', Arial, sans-serif))",
               fontSize: '0.82rem',
               display: 'inline-flex',
               alignItems: 'center',

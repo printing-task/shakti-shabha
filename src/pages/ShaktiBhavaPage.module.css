@@ -7,7 +7,7 @@
   min-height: 100vh;
   background: #FFFFFF;
   color: #111827;
-  font-family: var(--font-body, var(--sans, 'DM Sans', Arial, sans-serif));
+  font-family: var(--font-body, var(--sans, 'Inter', Arial, sans-serif));
 }
 
 /* ── Hero Banner ── */
