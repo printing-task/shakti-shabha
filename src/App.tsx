@@ -23,6 +23,7 @@ const ResearchPage = lazy(() => import('./pages/ResearchPage'))
 const GalleryPage = lazy(() => import('./pages/GalleryPage'))
 const ArticlesPage = lazy(() => import('./pages/ArticlesPage'))
 const CounsellingPage = lazy(() => import('./pages/CounsellingPage'))
+const ContactPage = lazy(() => import('./pages/ContactPage'))
 const LoginPage = lazy(() => import('./pages/LoginPage'))
 const RegisterPage = lazy(() => import('./pages/RegisterPage'))
 const AdminDashboard = lazy(() => import('./pages/AdminDashboard'))
@@ -165,6 +166,7 @@ export default function App() {
                 <Route path="/gallery"              element={<GalleryPage />} />
                 <Route path="/articles"             element={<ArticlesPage />} />
                 <Route path="/counselling"          element={<CounsellingPage />} />
+                <Route path="/contact"              element={<ContactPage />} />
                 <Route path="/case-study"           element={<CaseStudyPage />} />
                 <Route path="/research"             element={<ResearchPage />} />
                 <Route path="/brand"                element={<BrandPage />} />

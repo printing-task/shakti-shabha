@@ -43,6 +43,7 @@ const WHAT_WE_DO_ITEMS: DropdownItem[] = [
 
 const PRIMARY_LINKS_AFTER: NavLinkItem[] = [
   { label: 'Collaboration', to: '/sahyog' },
+  { label: 'Contact Us', to: '/contact' },
 ]
 
 export default function Navigation() {
